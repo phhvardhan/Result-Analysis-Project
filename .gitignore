@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+.env
+.venv/
+dist/
+build/
+.pytest_cache/
+.idea/
+.vscode/
+media/
+staticfiles/
